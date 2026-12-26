@@ -1,16 +1,35 @@
-## Hi there 👋
+# Abdur Rehman Khalil
 
-<!--
-**abdur-rehman-khalil/abdur-rehman-khalil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring SOC Analyst | HR Operations Background**
 
-Here are some ideas to get you started:
+📍 Peshawar, Pakistan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Target roles: **SOC Analyst Trainee · Junior SOC Analyst · Cybersecurity Intern**
+
+After three years in HR Operations at PTCL (2023–2026), I have moved into cybersecurity training — building networking foundations first, one hands-on lab at a time.
+
+## Currently learning / in training
+
+- CCNA training at Nethome Solutions (in progress)
+- SOC Analyst training at Nethome Solutions (in training)
+- CEH self-study with hands-on practical training at Nethome Solutions (in progress)
+- Networking Basics — Cisco Networking Academy (in progress)
+
+## Earned credentials
+
+- Introduction to Cybersecurity — Cisco Networking Academy (digital badge, Credly verified)
+- Getting Started with Cisco Packet Tracer — Cisco Networking Academy (certificate)
+
+## Hands-on labs documented on my portfolio
+
+- Cisco Packet Tracer topology and ICMP connectivity troubleshooting
+- IT-PSR / IT-ISB CCNA practical — ping at 0% loss on real Cisco hardware
+- Windows Server 2022, Kali Linux and SSH service configuration
+
+## Links
+
+- 🌐 Portfolio: https://abdur-rehman-khalil.github.io/
+- 💼 LinkedIn: https://www.linkedin.com/in/abdur-rehman-khalil-885099283/
+- 📧 Email: rehmankhankhalilets1@gmail.com
+
+Open to junior SOC opportunities and mentorship.
