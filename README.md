@@ -1,6 +1,6 @@
 # Abdur Rehman Khalil
 
-**Aspiring SOC Analyst | HR Operations Background**
+**Aspiring SOC Analyst | Aspiring Cybersecurity Analyst | HR Operations Background**
 
 📍 Peshawar, Pakistan
 
