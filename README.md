@@ -19,6 +19,7 @@ After three years in HR Operations at PTCL (2023–2026), I have moved into cybe
 
 - Introduction to Cybersecurity — Cisco Networking Academy (digital badge, Credly verified)
 - Getting Started with Cisco Packet Tracer — Cisco Networking Academy (certificate)
+- NVIDIA AI for All: From Basics to GenAI Practice - NVIDIA (Certificate of Completion)
 
 ## Hands-on labs documented on my portfolio
 
