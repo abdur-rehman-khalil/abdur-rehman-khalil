@@ -35,3 +35,9 @@ After three years in HR Operations at PTCL (2023–2026), I have moved into cybe
 - 📧 Email: rehmankhankhalilets1@gmail.com
 
 Open to junior SOC opportunities and mentorship.
+
+
+## CV
+
+- [My CV - Abdur Rehman Khalil (Design1 final)](./design1.pdf)
+  
