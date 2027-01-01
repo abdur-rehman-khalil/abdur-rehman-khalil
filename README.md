@@ -39,5 +39,5 @@ Open to junior SOC opportunities and mentorship.
 
 ## CV
 
-- [My CV - Abdur Rehman Khalil (Design1 final)](./design1.pdf)
+- [My CV - Abdur Rehman Khalil](./Abdur_Rehman_Khalil_CV.pdf)
   
