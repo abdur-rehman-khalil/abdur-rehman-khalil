@@ -4,7 +4,7 @@
 
 📍 Peshawar, Pakistan
 
-Target roles: **SOC Analyst Trainee · Junior SOC Analyst · Cybersecurity Intern**
+Target roles: **SOC Analyst • Cybersecurity Analyst**
 
 After three years in HR Operations at PTCL (2023–2026), I have moved into cybersecurity training — building networking foundations first, one hands-on lab at a time.
 
@@ -13,11 +13,13 @@ After three years in HR Operations at PTCL (2023–2026), I have moved into cybe
 - CCNA training at Nethome Solutions (in progress)
 - SOC Analyst training at Nethome Solutions (in training)
 - CEH self-study with hands-on practical training at Nethome Solutions (in progress)
-- Networking Basics — Cisco Networking Academy (in progress)
+
 
 ## Earned credentials
 
 - Introduction to Cybersecurity — Cisco Networking Academy (digital badge, Credly verified)
+
+- Networking Basics — Cisco Networking Academy (digital badge, Credly verified)
 - Getting Started with Cisco Packet Tracer — Cisco Networking Academy (certificate)
 - NVIDIA AI for All: From Basics to GenAI Practice - NVIDIA (Certificate of Completion)
 
@@ -34,7 +36,7 @@ After three years in HR Operations at PTCL (2023–2026), I have moved into cybe
 - 💼 LinkedIn: https://www.linkedin.com/in/abdur-rehman-khalil-885099283/
 - 📧 Email: rehmankhankhalilets1@gmail.com
 
-Open to junior SOC opportunities and mentorship.
+Open to SOC Analyst • Cybersecurity Analyst opportunities and mentorship.
 
 
 ## CV
